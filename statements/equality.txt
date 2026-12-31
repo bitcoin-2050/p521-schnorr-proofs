@@ -1,0 +1,249 @@
+SamePoints.same_double
+     : forall (x y z : Lean.Nat) (a b c : BinNums.Z),
+       SamePoints.stands x a ->
+       SamePoints.stands y b ->
+       SamePoints.stands z c ->
+       SamePoints.three_stand
+         (ImportSpecification.P521Schnorr_Export_doubled x y z)
+         (PointFormulas.doubled (a, b, c))
+SamePoints.same_unchecked_sum
+     : forall (x1 y1 z1 x2 y2 z2 : Lean.Nat) (a1 b1 c1 a2 b2 c2 : BinNums.Z),
+       SamePoints.stands x1 a1 ->
+       SamePoints.stands y1 b1 ->
+       SamePoints.stands z1 c1 ->
+       SamePoints.stands x2 a2 ->
+       SamePoints.stands y2 b2 ->
+       SamePoints.stands z2 c2 ->
+       SamePoints.three_stand
+         (ImportSpecification.P521Schnorr_Export_uncheckedSum x1 y1 z1 x2 y2
+            z2)
+         (PointFormulas.unchecked_sum (a1, b1, c1) (a2, b2, c2))
+SamePoints.same_unchecked_sum_with_affine
+     : forall (x1 y1 z1 x2 y2 : Lean.Nat) (a1 b1 c1 a2 b2 : BinNums.Z),
+       SamePoints.stands x1 a1 ->
+       SamePoints.stands y1 b1 ->
+       SamePoints.stands z1 c1 ->
+       SamePoints.stands x2 a2 ->
+       SamePoints.stands y2 b2 ->
+       SamePoints.three_stand
+         (ImportSpecification.P521Schnorr_Export_uncheckedSumWithAffine x1 y1
+            z1 x2 y2)
+         (PointFormulas.unchecked_sum_with_affine (a1, b1, c1) (a2, b2))
+SamePoints.same_checked_sum
+     : forall (x1 y1 z1 x2 y2 z2 : Lean.Nat) (a1 b1 c1 a2 b2 c2 : BinNums.Z),
+       SamePoints.stands x1 a1 ->
+       SamePoints.stands y1 b1 ->
+       SamePoints.stands z1 c1 ->
+       SamePoints.stands x2 a2 ->
+       SamePoints.stands y2 b2 ->
+       SamePoints.stands z2 c2 ->
+       SamePoints.three_stand
+         (ImportSpecification.P521Schnorr_Export_checkedSum x1 y1 z1 x2 y2 z2)
+         (PointFormulas.checked_sum (a1, b1, c1) (a2, b2, c2))
+SamePoints.same_opposite
+     : forall (y : Lean.Nat) (b : BinNums.Z),
+       SamePoints.stands y b ->
+       SamePoints.stands (ImportSpecification.P521Schnorr_Export_oppositeY y)
+         (BinInt.Z.sub BinNums.Z0 b)
+SamePoints.same_affine_point
+     : forall (x y z affine_x affine_y : Lean.Nat) (a b c a' b' : BinNums.Z),
+       SamePoints.stands x a ->
+       SamePoints.stands y b ->
+       SamePoints.stands z c ->
+       SamePoints.stands affine_x a' ->
+       SamePoints.stands affine_y b' ->
+       SameNumbers.truth
+         (ImportSpecification.P521Schnorr_Export_isAffinePoint x y z affine_x
+            affine_y) =
+       PointFormulas.is_affine_point (a, b, c) (a', b')
+SamePoints.same_point_equality
+     : forall (x1 y1 z1 x2 y2 z2 : Lean.Nat) (a1 b1 c1 a2 b2 c2 : BinNums.Z),
+       SamePoints.stands x1 a1 ->
+       SamePoints.stands y1 b1 ->
+       SamePoints.stands z1 c1 ->
+       SamePoints.stands x2 a2 ->
+       SamePoints.stands y2 b2 ->
+       SamePoints.stands z2 c2 ->
+       SameNumbers.truth
+         (ImportSpecification.P521Schnorr_Export_isSamePoint x1 y1 z1 x2 y2
+            z2) =
+       PointFormulas.is_same_point (a1, b1, c1) (a2, b2, c2)
+SameEncodings.same_curve
+     : forall (x y : Lean.Nat) (a b : BinNums.Z),
+       SamePoints.stands x a ->
+       SamePoints.stands y b ->
+       SameNumbers.truth
+         (ImportSpecification.P521Schnorr_Export_isOnCurve x y) =
+       PointFormulas.is_on_curve (a, b)
+SameEncodings.same_generator_x
+     : BinInt.Z.of_nat
+         (SameNumbers.number
+            ImportSpecification.P521Schnorr_Export_generatorX) =
+       Specification.limbs_value PointFormulas.generator_x_limbs
+SameEncodings.same_generator_y
+     : BinInt.Z.of_nat
+         (SameNumbers.number
+            ImportSpecification.P521Schnorr_Export_generatorY) =
+       Specification.limbs_value PointFormulas.generator_y_limbs
+SameEncodings.same_y_of_parity
+     : forall (x : Lean.Nat) (a : BinNums.Z)
+         (y_is_odd : ImportSpecification.Bool),
+       SamePoints.stands x a ->
+       SameEncodings.option_stands
+         (ImportSpecification.P521Schnorr_Export_yOfParity x y_is_odd)
+         (PointFormulas.y_of_parity a (SameNumbers.truth y_is_odd))
+SameEncodings.same_point_encoding
+     : forall (x y : Lean.Nat) (a b : BinNums.Z),
+       SamePoints.stands x a ->
+       SamePoints.stands y b ->
+       @SameNumbers.list_of Lean.Nat BinNums.Z
+         (fun byte : Lean.Nat => BinInt.Z.of_nat (SameNumbers.number byte))
+         (ImportSpecification.P521Schnorr_Export_pointEncoding x y) =
+       EncodingSpecs.point_encoding (a, b)
+SameEncodings.same_decoded_point
+     : forall bytes : ImportSpecification.List_inst1 Lean.Nat,
+       SameEncodings.answer_stands
+         (ImportSpecification.P521Schnorr_Export_pointAnswer bytes)
+         (EncodingSpecs.decoded_point
+            (@SameNumbers.list_of Lean.Nat BinNums.Z
+               (fun byte : Lean.Nat =>
+                BinInt.Z.of_nat (SameNumbers.number byte))
+               bytes))
+SameEncodings.same_nonce_point_bytes
+     : forall wire : ImportSpecification.List_inst1 Lean.Nat,
+       @SameNumbers.list_of Lean.Nat BinNums.Z
+         (fun byte : Lean.Nat => BinInt.Z.of_nat (SameNumbers.number byte))
+         (ImportSpecification.P521Schnorr_Export_noncePointBytes wire) =
+       EncodingSpecs.nonce_point_bytes
+         (@SameNumbers.list_of Lean.Nat BinNums.Z
+            (fun byte : Lean.Nat => BinInt.Z.of_nat (SameNumbers.number byte))
+            wire)
+SameEncodings.same_response_bytes
+     : forall wire : ImportSpecification.List_inst1 Lean.Nat,
+       @SameNumbers.list_of Lean.Nat BinNums.Z
+         (fun byte : Lean.Nat => BinInt.Z.of_nat (SameNumbers.number byte))
+         (ImportSpecification.P521Schnorr_Export_responseBytes wire) =
+       EncodingSpecs.response_bytes
+         (@SameNumbers.list_of Lean.Nat BinNums.Z
+            (fun byte : Lean.Nat => BinInt.Z.of_nat (SameNumbers.number byte))
+            wire)
+SameEncodings.same_joined_bytes
+     : forall nonce_point response : ImportSpecification.List_inst1 Lean.Nat,
+       @SameNumbers.list_of Lean.Nat BinNums.Z
+         (fun byte : Lean.Nat => BinInt.Z.of_nat (SameNumbers.number byte))
+         (ImportSpecification.P521Schnorr_Export_joinedBytes nonce_point
+            response) =
+       EncodingSpecs.joined_bytes
+         (@SameNumbers.list_of Lean.Nat BinNums.Z
+            (fun byte : Lean.Nat => BinInt.Z.of_nat (SameNumbers.number byte))
+            nonce_point)
+         (@SameNumbers.list_of Lean.Nat BinNums.Z
+            (fun byte : Lean.Nat => BinInt.Z.of_nat (SameNumbers.number byte))
+            response)
+SameTables.tables_of_the_source_pass
+     : SameProduct.tables_stand
+         (SameTables.lean_tables TableConstants.written_numbers)
+         TableConstants.written_numbers /\
+       ImportSpecification.P521Schnorr_Export_areTables
+         (SameTables.lean_tables TableConstants.written_numbers) =
+       ImportSpecification.Bool_true
+SameProduct.same_digits
+     : forall window value : Lean.Nat,
+       BinInt.Z.le (BinInt.Z.pos (BinNums.xO BinNums.xH))
+         (BinInt.Z.of_nat (SameNumbers.number window)) ->
+       @SameProduct.all_stand ImportSpecification.P521Schnorr_Export_Digit
+         BinNums.Z SameProduct.digit_stands
+         (ImportSpecification.P521Schnorr_Export_digitsOf window value)
+         (SignedDigits.signed_digits
+            (BinInt.Z.of_nat (SameNumbers.number window))
+            (BinInt.Z.of_nat (SameNumbers.number value))
+            MultiplicationFormulas.chunk_bits)
+SameProduct.same_generator_minus_point
+     : forall (tables : ImportSpecification.P521Schnorr_Export_Tables)
+         (table_values : list (list PointFormulas.affine_numbers))
+         (generator_scalar point_scalar : Lean.Nat)
+         (point : ImportSpecification.P521Schnorr_Export_Affine)
+         (numbers : PointFormulas.affine_numbers),
+       SameProduct.tables_stand tables table_values ->
+       SameProduct.two_stand point numbers ->
+       SamePoints.three_stand
+         (ImportSpecification.P521Schnorr_Export_generatorMinusPoint tables
+            generator_scalar point_scalar point)
+         (MultiplicationFormulas.generator_minus_point table_values
+            (BinInt.Z.of_nat (SameNumbers.number generator_scalar))
+            (BinInt.Z.of_nat (SameNumbers.number point_scalar)) numbers)
+SameProduct.same_is_point
+     : forall
+         (point : ImportSpecification.Prod_inst3 Lean.Nat
+                    (ImportSpecification.Prod_inst3 Lean.Nat Lean.Nat))
+         (affine : ImportSpecification.P521Schnorr_Export_Affine)
+         (numbers : PointFormulas.jacobian_numbers)
+         (affine_numbers : PointFormulas.affine_numbers),
+       SamePoints.three_stand point numbers ->
+       SameProduct.two_stand affine affine_numbers ->
+       SameNumbers.truth
+         (ImportSpecification.P521Schnorr_Export_isPoint point affine) =
+       PointFormulas.is_affine_point numbers affine_numbers
+SameHash.same_shake256
+     : forall (message : ImportSpecification.List_inst1 Lean.Nat)
+         (output_length : Lean.Nat),
+       @SameNumbers.list_of Lean.Nat BinNums.Z
+         (fun byte : Lean.Nat => BinInt.Z.of_nat (SameNumbers.number byte))
+         (ImportSpecification.P521Schnorr_Export_shake message output_length) =
+       SpecificationShake.shake256
+         (@SameNumbers.list_of Lean.Nat BinNums.Z
+            (fun byte : Lean.Nat => BinInt.Z.of_nat (SameNumbers.number byte))
+            message)
+         (SameNumbers.number output_length)
+SameHash.same_draft_hash
+     : forall (output_length : Lean.Nat)
+         (tag : ImportSpecification.List_inst1 Lean.Nat)
+         (fields : ImportSpecification.List_inst1
+                     (ImportSpecification.List_inst1 Lean.Nat)),
+       @SameNumbers.list_of Lean.Nat BinNums.Z
+         (fun byte : Lean.Nat => BinInt.Z.of_nat (SameNumbers.number byte))
+         (ImportSpecification.P521Schnorr_Export_hashOfDraft output_length
+            tag fields) =
+       SpecificationShake.draft_hash (SameNumbers.number output_length)
+         (@SameNumbers.list_of Lean.Nat BinNums.Z
+            (fun byte : Lean.Nat => BinInt.Z.of_nat (SameNumbers.number byte))
+            tag)
+         (@SameNumbers.list_of (ImportSpecification.List_inst1 Lean.Nat)
+            (list BinNums.Z)
+            (@SameNumbers.list_of Lean.Nat BinNums.Z
+               (fun byte : Lean.Nat =>
+                BinInt.Z.of_nat (SameNumbers.number byte)))
+            fields)
+SameHash.same_challenge
+     : forall
+         nonce_point public_key
+          message : ImportSpecification.List_inst1 Lean.Nat,
+       @SameNumbers.list_of Lean.Nat BinNums.Z
+         (fun byte : Lean.Nat => BinInt.Z.of_nat (SameNumbers.number byte))
+         (ImportSpecification.P521Schnorr_Export_challengeOf nonce_point
+            public_key message) =
+       SpecificationShake.challenge_bytes
+         (@SameNumbers.list_of Lean.Nat BinNums.Z
+            (fun byte : Lean.Nat => BinInt.Z.of_nat (SameNumbers.number byte))
+            nonce_point)
+         (@SameNumbers.list_of Lean.Nat BinNums.Z
+            (fun byte : Lean.Nat => BinInt.Z.of_nat (SameNumbers.number byte))
+            public_key)
+         (@SameNumbers.list_of Lean.Nat BinNums.Z
+            (fun byte : Lean.Nat => BinInt.Z.of_nat (SameNumbers.number byte))
+            message)
+SameVerdict.verdict_with_the_tables_of_the_source
+     : forall key message signature : list BinNums.Z,
+       @ListDef.Forall BinNums.Z (BinInt.Z.le BinNums.Z0) key ->
+       @ListDef.Forall BinNums.Z (BinInt.Z.le BinNums.Z0) message ->
+       @ListDef.Forall BinNums.Z (BinInt.Z.le BinNums.Z0) signature ->
+       ImportSpecification.P521Schnorr_Export_areTables
+         (SameTables.lean_tables TableConstants.written_numbers) =
+       ImportSpecification.Bool_true /\
+       SameNumbers.truth
+         (ImportSpecification.P521Schnorr_Export_accepts
+            (SameTables.lean_tables TableConstants.written_numbers)
+            (SameVerdict.lean_bytes key) (SameVerdict.lean_bytes message)
+            (SameVerdict.lean_bytes signature)) =
+       VerifyFormulas.accepted_by_c TableConstants.written_numbers key
+         message signature

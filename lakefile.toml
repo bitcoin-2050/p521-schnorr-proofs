@@ -1,0 +1,20 @@
+name = "P521SchnorrProofs"
+defaultTargets = ["P521Schnorr", "P521SchnorrRust"]
+
+[[require]]
+name = "aeneas"
+git = "https://github.com/AeneasVerif/aeneas"
+rev = "6aaefc2be07fd1dc53a4074c383c29b33ff369fb"
+subDir = "backends/lean"
+
+# What the code must compute. It imports nothing.
+[[lean_lib]]
+name = "P521Schnorr"
+srcDir = "specification"
+globs = ["P521Schnorr.+"]
+
+# The translation of the Rust crate, and the proofs about it.
+[[lean_lib]]
+name = "P521SchnorrRust"
+srcDir = "rust"
+globs = ["P521SchnorrRust.+"]

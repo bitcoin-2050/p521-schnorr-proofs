@@ -1,0 +1,697 @@
+Int128.body_uint128_set
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_uint128_set Specs.uint128_set_spec
+Int128.body_uint128_add_word
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_uint128_add_word Specs.uint128_add_word_spec
+Int128.body_uint128_add
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_uint128_add Specs.uint128_add_spec
+Int128.body_uint128_add_product
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_uint128_add_product Specs.uint128_add_product_spec
+Int128.body_uint128_shift_right
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_uint128_shift_right Specs.uint128_shift_right_spec
+Int128.body_uint128_low_word
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_uint128_low_word Specs.uint128_low_word_spec
+Columns.body_take_limb
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs library.f_p521_take_limb
+         Specs.take_limb_spec
+WordCopies.body_copy_words
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_copy_words Specs.copy_words_spec
+FieldAdd.body_store_sums
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_field_store_sums Specs.store_sums_spec
+FieldAdd.body_field_add
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs library.f_p521_field_add
+         Specs.field_add_spec
+FieldMul.body_field_mul
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs library.f_p521_field_mul
+         Specs.field_mul_spec
+ConstantTime.body_mask_from_bit
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_mask_from_bit Specs.mask_from_bit_spec
+ConstantTime.body_mask_if_zero
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_mask_if_zero Specs.mask_if_zero_spec
+ConstantTime.body_mask_is_yes
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_mask_is_yes Specs.mask_is_yes_spec
+ConstantTime.body_select_word
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_select_word Specs.select_word_spec
+ConstantTime.body_select_words
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_select_words Specs.select_words_spec
+FieldLinear.body_zero_words
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_zero_words Specs.zero_words_spec
+FieldLinear.body_field_copy
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_field_copy Specs.field_copy_spec
+FieldLinear.body_field_sub
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs library.f_p521_field_sub
+         Specs.field_sub_spec
+FieldLinear.body_field_negate
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_field_negate Specs.field_negate_spec
+FieldLinear.body_field_double
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_field_double Specs.field_double_spec
+FieldLinear.body_field_mul_small
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_field_mul_small Specs.field_mul_small_spec
+FieldSquare.body_field_square_inlined
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_field_square_inlined Specs.field_square_inlined_spec
+FieldSquare.body_field_square
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_field_square Specs.field_square_spec
+FieldSquare.body_field_square_repeatedly
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_field_square_repeatedly
+         Specs.field_square_repeatedly_spec
+RunDoubling.body_double_run
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_double_run Specs.double_run_spec
+CanonicalForm.body_ripple_carry
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_field_ripple_carry Specs.ripple_carry_spec
+CanonicalForm.body_turn_prime_into_zero
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_field_turn_prime_into_zero
+         Specs.turn_prime_into_zero_spec
+CanonicalForm.body_canonical_limbs
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_field_canonical_limbs Specs.canonical_limbs_spec
+FieldQuestions.body_field_is_zero
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_field_is_zero Specs.field_is_zero_spec
+FieldQuestions.body_field_is_odd
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_field_is_odd Specs.field_is_odd_spec
+FieldQuestions.body_field_equals
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_field_equals Specs.field_equals_spec
+FieldChoices.body_field_select
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_field_select Specs.field_select_spec
+FieldChoices.body_field_negate_if
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_field_negate_if Specs.field_negate_if_spec
+FieldRoot.body_field_sqrt
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_field_sqrt Specs.field_sqrt_spec
+FieldInversion.body_field_invert
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_field_invert Specs.field_invert_spec
+FieldBytes.body_limbs_from_bytes
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_limbs_from_bytes Specs.limbs_from_bytes_spec
+FieldBytes.body_bytes_from_limbs
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_bytes_from_limbs Specs.bytes_from_limbs_spec
+FieldBytes.body_field_to_bytes
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_field_to_bytes Specs.field_to_bytes_spec
+FieldBytes.body_is_below_prime
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_is_below_prime Specs.is_below_prime_spec
+FieldBytes.body_field_from_bytes
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_field_from_bytes Specs.field_from_bytes_spec
+Keccak.body_rotate_left
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_rotate_left Specs.rotate_left_spec
+Keccak.body_keccak_theta
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_keccak_theta Specs.keccak_theta_spec
+Keccak.body_keccak_rho_pi
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_keccak_rho_pi Specs.keccak_rho_pi_spec
+Keccak.body_keccak_chi
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_keccak_chi Specs.keccak_chi_spec
+Keccak.body_keccak_permute
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_keccak_permute Specs.keccak_permute_spec
+Sponge.body_keccak_xor_byte
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_keccak_xor_byte Specs.keccak_xor_byte_spec
+Sponge.body_keccak_byte
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_keccak_byte Specs.keccak_byte_spec
+Sponge.body_shake256_init
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_shake256_init Specs.shake256_init_spec
+Sponge.body_shake256_absorb
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_shake256_absorb Specs.shake256_absorb_spec
+Sponge.body_shake256_squeeze
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_shake256_squeeze Specs.shake256_squeeze_spec
+Framing.body_absorb_length
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_absorb_length Specs.absorb_length_spec
+Framing.body_absorb_field
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_absorb_field Specs.absorb_field_spec
+Framing.body_start_hash
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_start_hash Specs.start_hash_spec
+Framing.body_hash_fields_of_profile
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_hash_fields_of_profile
+         Specs.hash_fields_of_profile_spec
+Framing.body_hash_fields
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_hash_fields Specs.hash_fields_spec
+Framing.body_challenge
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs library.f_p521_challenge
+         Specs.challenge_spec
+PointCopies.body_affine_copy
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_affine_copy PointSpecs.affine_copy_spec
+PointCopies.body_jacobian_copy
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_jacobian_copy PointSpecs.jacobian_copy_spec
+PointCopies.body_affine_generator
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_affine_generator PointSpecs.affine_generator_spec
+PointCopies.body_jacobian_infinity
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_jacobian_infinity PointSpecs.jacobian_infinity_spec
+PointCopies.body_affine_negate
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_affine_negate PointSpecs.affine_negate_spec
+PointCopies.body_jacobian_negate
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_jacobian_negate PointSpecs.jacobian_negate_spec
+PointCopies.body_affine_to_jacobian
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_affine_to_jacobian PointSpecs.affine_to_jacobian_spec
+PointQuestions.body_curve_right_side
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_curve_right_side PointSpecs.curve_right_side_spec
+PointQuestions.body_affine_is_on_curve
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_affine_is_on_curve PointSpecs.affine_is_on_curve_spec
+PointQuestions.body_affine_from_x_and_parity
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_affine_from_x_and_parity
+         PointSpecs.affine_from_x_and_parity_spec
+PointQuestions.body_jacobian_is_infinity
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_jacobian_is_infinity
+         PointSpecs.jacobian_is_infinity_spec
+PointQuestions.body_jacobian_equals_affine
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_jacobian_equals_affine
+         PointSpecs.jacobian_equals_affine_spec
+PointAddition.body_jacobian_equals
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_jacobian_equals PointSpecs.jacobian_equals_spec
+PointDouble.body_jacobian_double
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_jacobian_double PointSpecs.jacobian_double_spec
+PointAddition.body_bring_to_common_denominator
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_bring_to_common_denominator
+         PointSpecs.bring_to_common_denominator_spec
+PointAddition.body_finish_addition
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_finish_addition PointSpecs.finish_addition_spec
+PointAddition.body_jacobian_add_affine_unchecked
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_jacobian_add_affine_unchecked
+         PointSpecs.jacobian_add_affine_unchecked_spec
+PointAddition.body_jacobian_add_unchecked
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_jacobian_add_unchecked
+         PointSpecs.jacobian_add_unchecked_spec
+PointAddition.body_jacobian_add_checked
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_jacobian_add_checked
+         PointSpecs.jacobian_add_checked_spec
+PointAddition.body_jacobian_add_affine_checked
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_jacobian_add_affine_checked
+         PointSpecs.jacobian_add_affine_checked_spec
+Encoding.body_copy_bytes
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_copy_bytes EncodingSpecs.copy_bytes_spec
+Encoding.body_encode_point
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_encode_point EncodingSpecs.encode_point_spec
+Encoding.body_decode_coordinate
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_decode_coordinate
+         EncodingSpecs.decode_coordinate_spec
+Encoding.body_decode_point
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_decode_point EncodingSpecs.decode_point_spec
+Encoding.body_split_signature
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_split_signature EncodingSpecs.split_signature_spec
+Encoding.body_join_signature
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_join_signature EncodingSpecs.join_signature_spec
+ScalarReading.body_subtract_limbs
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_subtract_limbs ScalarSpecs.subtract_limbs_spec
+ScalarReading.body_is_below_order
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_is_below_order ScalarSpecs.is_below_order_spec
+ScalarReading.body_scalar_from_bytes
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_scalar_from_bytes ScalarSpecs.scalar_from_bytes_spec
+PublicNumbers.body_public_number_from_bytes
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_public_number_from_bytes
+         ScalarSpecs.public_number_from_bytes_spec
+PublicNumbers.body_public_number_word
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_public_number_word
+         ScalarSpecs.public_number_word_spec
+PublicNumbers.body_public_number_bits
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_public_number_bits
+         ScalarSpecs.public_number_bits_spec
+PublicNumbers.body_public_number_slice
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_public_number_slice
+         ScalarSpecs.public_number_slice_spec
+WnafDigits.body_wnaf_digits
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_wnaf_digits ScalarSpecs.wnaf_digits_spec
+ScalarArithmetic.body_scalar_copy
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_scalar_copy ScalarArithmeticSpecs.scalar_copy_spec
+ScalarArithmetic.body_scalar_to_bytes
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_scalar_to_bytes
+         ScalarArithmeticSpecs.scalar_to_bytes_spec
+ScalarArithmetic.body_scalar_zero_mask
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_scalar_zero_mask
+         ScalarArithmeticSpecs.scalar_zero_mask_spec
+ScalarArithmetic.body_scalar_is_zero
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_scalar_is_zero
+         ScalarArithmeticSpecs.scalar_is_zero_spec
+ScalarArithmetic.body_scalar_odd_mask
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_scalar_odd_mask
+         ScalarArithmeticSpecs.scalar_odd_mask_spec
+ScalarArithmetic.body_scalar_select
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_scalar_select
+         ScalarArithmeticSpecs.scalar_select_spec
+ScalarArithmetic.body_subtract_order_once
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_subtract_order_once
+         ScalarArithmeticSpecs.subtract_order_once_spec
+ScalarArithmetic.body_scalar_add
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_scalar_add ScalarArithmeticSpecs.scalar_add_spec
+ScalarArithmetic.body_scalar_negate
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_scalar_negate
+         ScalarArithmeticSpecs.scalar_negate_spec
+WideColumns.body_carry_wide_columns
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_carry_wide_columns
+         ScalarArithmeticSpecs.carry_wide_columns_spec
+ScalarFold.body_bits_from_521
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_bits_from_521
+         ScalarArithmeticSpecs.bits_from_521_spec
+ScalarFold.body_fold_at_bit_521
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_fold_at_bit_521
+         ScalarArithmeticSpecs.fold_at_bit_521_spec
+ScalarProduct.body_scalar_reduce_wide
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_scalar_reduce_wide
+         ScalarArithmeticSpecs.scalar_reduce_wide_spec
+ScalarProduct.body_scalar_from_bytes_reduced
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_scalar_from_bytes_reduced
+         ScalarArithmeticSpecs.scalar_from_bytes_reduced_spec
+ScalarProduct.body_scalar_mul
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_scalar_mul ScalarArithmeticSpecs.scalar_mul_spec
+RunningSums.body_running_double
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_running_double
+         MultiplicationSpecs.running_double_spec
+RunningSums.body_running_add
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_running_add MultiplicationSpecs.running_add_spec
+RunningSums.body_running_add_affine
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_running_add_affine
+         MultiplicationSpecs.running_add_affine_spec
+RunningSums.body_odd_multiple_index
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_odd_multiple_index
+         MultiplicationSpecs.odd_multiple_index_spec
+OddMultiples.body_odd_multiples
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_odd_multiples MultiplicationSpecs.odd_multiples_spec
+MultiplicationPlan.body_plan_chunk
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_plan_chunk MultiplicationSpecs.plan_chunk_spec
+MultiplicationPlan.body_plan_init
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs library.f_p521_plan_init
+         MultiplicationSpecs.plan_init_spec
+RunningSums.body_chunk_table
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_chunk_table MultiplicationSpecs.chunk_table_spec
+MultiplicationRun.body_plan_add_chunk_term
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_plan_add_chunk_term
+         MultiplicationSpecs.plan_add_chunk_term_spec
+MultiplicationRun.body_running_add_multiple
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_running_add_multiple
+         MultiplicationSpecs.running_add_multiple_spec
+MultiplicationRun.body_plan_run
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs library.f_p521_plan_run
+         MultiplicationSpecs.plan_run_spec
+MultiplicationRun.body_generator_minus_point
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_generator_minus_point
+         MultiplicationSpecs.generator_minus_point_spec
+PublicKey.body_zero_bytes
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_zero_bytes PublicKeySpecs.zero_bytes_spec
+PublicKey.body_start_detail
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_start_detail PublicKeySpecs.start_detail_spec
+PublicKey.body_public_key_zero
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_public_key_zero PublicKeySpecs.public_key_zero_spec
+PublicKey.body_public_key_status
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_public_key_status
+         PublicKeySpecs.public_key_status_spec
+PublicKey.body_public_key_set
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_public_key_set PublicKeySpecs.public_key_set_spec
+PublicKey.body_public_key_parse
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_schnorr_public_key_parse
+         PublicKeySpecs.public_key_parse_spec
+PublicKey.body_public_key_serialize
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_schnorr_public_key_serialize
+         PublicKeySpecs.public_key_serialize_spec
+Verify.body_decode_parts
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_decode_parts VerifySpecs.decode_parts_spec
+Verify.body_read_wire
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs library.f_p521_read_wire
+         VerifySpecs.read_wire_spec
+Verify.body_decode_signature
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_decode_signature VerifySpecs.decode_signature_spec
+Verify.body_public_key_point
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_public_key_point VerifySpecs.public_key_point_spec
+Verify.body_equation_holds
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_equation_holds VerifySpecs.equation_holds_spec
+Verify.body_verify_parts
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_verify_parts VerifySpecs.verify_parts_spec
+Verify.body_verify_wire
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_verify_wire VerifySpecs.verify_wire_spec
+Verify.body_schnorr_verify
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Defs.semax_body
+         Program.Vprog Specs.Gprog Program.CompSpecs
+         library.f_p521_schnorr_verify VerifySpecs.schnorr_verify_spec
+Linking.every_function_keeps_its_promise
+     : @SeparationLogicAsLogicSoundness.MainTheorem.CSHL_PracticalLogic.CSHL_MinimumLogic.CSHL_Def.semax_func
+         NullExtension.Espec Program.Vprog Specs.Gprog Program.CompSpecs
+         (@Globalenvs.Genv.globalenv (Ctypes.fundef Clight.function)
+            Ctypes.type
+            (@Ctypes.program_of_program Clight.function library.prog))
+         Specs.proved_functions Specs.proved_specs
+Constants.constants_are_variables_of_the_program
+     : @ListDef.Forall (AST.ident * AST.globvar Ctypes.type)
+         (fun '(name, variable) =>
+          @List.In
+            (AST.ident *
+             AST.globdef (Ctypes.fundef Clight.function) Ctypes.type)
+            (name,
+             @AST.Gvar (Ctypes.fundef Clight.function) Ctypes.type variable)
+            (@Ctypes.prog_defs Clight.function library.prog) /\
+          @AST.gvar_readonly Ctypes.type variable = true /\
+          @AST.gvar_volatile Ctypes.type variable = false)
+         Constants.constant_variables
+Constants.constants_hold_what_the_specification_says
+     : forall gv : AST.ident -> Values.val,
+       @ListDef.Forall (AST.ident * AST.globvar Ctypes.type)
+         (fun '(name, _) => val_lemmas.headptr (gv name))
+         Constants.constant_variables ->
+       @seplog.derives mpred.mpred SeparationLogic.Nveric
+         (SeparationLogic.globvars2pred gv Constants.constant_variables)
+         (@seplog.sepcon mpred.mpred SeparationLogic.Nveric
+            SeparationLogic.Sveric
+            (@seplog.sepcon mpred.mpred SeparationLogic.Nveric
+               SeparationLogic.Sveric
+               (@seplog.sepcon mpred.mpred SeparationLogic.Nveric
+                  SeparationLogic.Sveric
+                  (MemoryValues.field_constant gv library._P521_FIELD_ZERO
+                     MemoryValues.zero_limbs)
+                  (MemoryValues.keccak_tables gv))
+               (MemoryValues.draft_texts gv))
+            (ScalarSpecs.order_limbs gv))
+PointConstants.curve_constants_are_variables_of_the_program
+     : @ListDef.Forall (AST.ident * AST.globvar Ctypes.type)
+         (fun '(name, variable) =>
+          @List.In
+            (AST.ident *
+             AST.globdef (Ctypes.fundef Clight.function) Ctypes.type)
+            (name,
+             @AST.Gvar (Ctypes.fundef Clight.function) Ctypes.type variable)
+            (@Ctypes.prog_defs Clight.function library.prog) /\
+          @AST.gvar_readonly Ctypes.type variable = true /\
+          @AST.gvar_volatile Ctypes.type variable = false)
+         PointConstants.curve_variables
+PointConstants.curve_constants_hold_what_the_specification_says
+     : forall gv : AST.ident -> Values.val,
+       @ListDef.Forall (AST.ident * AST.globvar Ctypes.type)
+         (fun '(name, _) => val_lemmas.headptr (gv name))
+         PointConstants.curve_variables ->
+       @seplog.derives mpred.mpred SeparationLogic.Nveric
+         (SeparationLogic.globvars2pred gv PointConstants.curve_variables)
+         (@seplog.sepcon mpred.mpred SeparationLogic.Nveric
+            SeparationLogic.Sveric
+            (@seplog.sepcon mpred.mpred SeparationLogic.Nveric
+               SeparationLogic.Sveric
+               (@seplog.sepcon mpred.mpred SeparationLogic.Nveric
+                  SeparationLogic.Sveric
+                  (MemoryValues.field_constant gv library._P521_FIELD_ONE
+                     PointFormulas.one_limbs)
+                  (MemoryValues.field_constant gv library._P521_CURVE_B
+                     PointFormulas.curve_b_limbs))
+               (MemoryValues.field_constant gv library._P521_GENERATOR_X
+                  PointFormulas.generator_x_limbs))
+            (MemoryValues.field_constant gv library._P521_GENERATOR_Y
+               PointFormulas.generator_y_limbs))
+TableConstants.written_tables_pass
+     : TableNumbers.are_tables TableConstants.written_numbers = true
+TableConstants.written_tables_hold
+     : MultiplicationSpecs.tables_hold TableConstants.written_tables
+         TableConstants.written_numbers
+TableMemory.tables_are_variables_of_the_program
+     : @ListDef.Forall (AST.ident * AST.globvar Ctypes.type)
+         (fun '(name, variable) =>
+          @List.In
+            (AST.ident *
+             AST.globdef (Ctypes.fundef Clight.function) Ctypes.type)
+            (name,
+             @AST.Gvar (Ctypes.fundef Clight.function) Ctypes.type variable)
+            (@Ctypes.prog_defs Clight.function library.prog) /\
+          @AST.gvar_readonly Ctypes.type variable = true /\
+          @AST.gvar_volatile Ctypes.type variable = false)
+         TableMemory.table_variables
+TableMemory.tables_hold_the_points_of_the_source
+     : forall gv : AST.ident -> Values.val,
+       @ListDef.Forall (AST.ident * AST.globvar Ctypes.type)
+         (fun '(name, _) => val_lemmas.headptr (gv name))
+         TableMemory.table_variables ->
+       @seplog.derives mpred.mpred SeparationLogic.Nveric
+         (SeparationLogic.globvars2pred gv TableMemory.table_variables)
+         (MultiplicationSpecs.tables_at gv TableConstants.written_tables)
+ScalarConstants.scalar_constants_are_variables_of_the_program
+     : @ListDef.Forall (AST.ident * AST.globvar Ctypes.type)
+         (fun '(name, variable) =>
+          @List.In
+            (AST.ident *
+             AST.globdef (Ctypes.fundef Clight.function) Ctypes.type)
+            (name,
+             @AST.Gvar (Ctypes.fundef Clight.function) Ctypes.type variable)
+            (@Ctypes.prog_defs Clight.function library.prog) /\
+          @AST.gvar_readonly Ctypes.type variable = true /\
+          @AST.gvar_volatile Ctypes.type variable = false)
+         ScalarConstants.scalar_variables
+ScalarConstants.scalar_constants_hold_what_the_specification_says
+     : forall gv : AST.ident -> Values.val,
+       @ListDef.Forall (AST.ident * AST.globvar Ctypes.type)
+         (fun '(name, _) => val_lemmas.headptr (gv name))
+         ScalarConstants.scalar_variables ->
+       @seplog.derives mpred.mpred SeparationLogic.Nveric
+         (SeparationLogic.globvars2pred gv ScalarConstants.scalar_variables)
+         (@seplog.sepcon mpred.mpred SeparationLogic.Nveric
+            SeparationLogic.Sveric (ScalarArithmeticSpecs.scalar_zero gv)
+            (ScalarArithmeticSpecs.complement_limbs gv))
+Verify.verify_status_is_accepted_by_c
+     : forall (table_numbers : list (list PointFormulas.affine_numbers))
+         (key message signature : list BinNums.Z)
+         (key_numbers : PointFormulas.affine_numbers),
+       PublicKeySpecs.read_key (@Zcomplements.Zlength BinNums.Z key) key =
+       PublicKeySpecs.key_read key_numbers ->
+       VerifyFormulas.verify_status table_numbers key_numbers message
+         signature =
+       VerifyFormulas.status_ok <->
+       VerifyFormulas.accepted_by_c table_numbers key message signature =
+       true

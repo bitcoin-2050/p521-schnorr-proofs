@@ -1,0 +1,17 @@
+# Private notes of the author, never published.
+/PLAN.md
+# Build outputs.
+.lake/
+_build/
+__pycache__/
+*.olean
+*.vo
+*.vok
+*.vos
+*.glob
+.*.aux
+# Files of CompCert and files produced by clightgen: never in a public repository until their
+# licence for publication is settled (INRIA Non-Commercial License Agreement).
+/c/generated-clightgen/
+# Outputs of reproduce.sh.
+/reproduce-results/
