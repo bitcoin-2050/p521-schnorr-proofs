@@ -14,9 +14,9 @@ Any tool may help you find a bug. A report that you cannot explain yourself, or 
 
 ## What counts
 
-- A theorem of the README whose function does something else than its statement.
-- A statement that does not say what the README says of it.
-- An assumption that the README does not name.
+- A theorem of the pages whose function does something else than its statement.
+- A statement that does not say what its page says of it.
+- An assumption that ASSUMPTIONS.md does not name.
 - A way to make `tools/check_proofs.py` accept a proof that is open, or a source that changed.
 
 A vulnerability of the libraries themselves goes to their own repositories, `p521-schnorr` and `p521-schnorr-rs`.

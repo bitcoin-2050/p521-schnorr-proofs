@@ -24,6 +24,7 @@ sys.path.insert(0, str(PROOFS_FOLDER / "tools"))
 import call_forms  # noqa: E402  (the folder is added to the path just above)
 import check_proofs  # noqa: E402
 import ndjson_to_text_export  # noqa: E402
+import proved_pages  # noqa: E402
 import statements as statement_records  # noqa: E402
 
 LIBRARY_FOLDER = os.environ.get("P521_LIBRARY")
@@ -463,16 +464,16 @@ class PagesOfTheLibraryTests(unittest.TestCase):
             # Every place where the name stands is a call, except the definition.
             self.assertEqual(sum(placements.values()), words - 1, function)
 
-    def test_derived_the_readme_counts_the_calls_as_they_are(self):
+    def test_derived_the_pages_count_the_calls_as_they_are(self):
         counts = call_forms.check_call_forms(Path(LIBRARY_FOLDER), self.operands_text, self.specs_text)
         placed_counts = [placements for function, placements in counts.items()
                          if function not in call_forms.APART_FUNCTIONS]
         total = sum(sum(placements.values()) for placements in placed_counts)
         over_an_operand = sum(count for placements in placed_counts for placement, count in placements.items()
                               if placement not in ("all_apart", "left_is_right", "operand_apart"))
-        readme = " ".join((PROOFS_FOLDER / "README.md").read_text().split())
+        page = (PROOFS_FOLDER / "proved" / "1-numbers-modulo-p.md").read_text()
         sentence = f"of its {total} calls to these functions, {over_an_operand} write over an operand"
-        self.assertIn(sentence, readme)
+        self.assertIn(sentence, page)
 
     # "Every function" of src/point.h, src/encoding.h, src/scalar.h, src/verify_multiply.h and src/verify.h is said in
     # the pages.
@@ -487,16 +488,17 @@ class PagesOfTheLibraryTests(unittest.TestCase):
 
 class RepositoryTests(unittest.TestCase):
     def test_derived_the_pages_name_every_theorem_and_every_axiom(self):
-        readme = (PROOFS_FOLDER / "README.md").read_text()
+        # The full name of a theorem is read in the file that its link leads to.
+        listed_theorems = [theorem for page in proved_pages.pages_in_order(PROOFS_FOLDER)
+                           for theorem in proved_pages.theorems_of_page(PROOFS_FOLDER, page)]
         assumptions = (PROOFS_FOLDER / "ASSUMPTIONS.md").read_text()
         for language in check_proofs.read_theorems(PROOFS_FOLDER).values():
             for statement in language["theorems"]:
-                self.assertIn(f"`{statement['function']}`", readme)
-                self.assertIn(f"`{statement['theorem']}`", readme)
+                self.assertEqual(listed_theorems.count((statement["function"], statement["theorem"])), 1, statement)
             for axiom in language["allowed_axioms"]:
                 self.assertIn(f"`{axiom}`", assumptions)
         for theorem in check_proofs.read_theorems(PROOFS_FOLDER)["c"]["joined_by"]:
-            self.assertIn(f"`{theorem}`", readme)
+            self.assertEqual(listed_theorems.count((None, theorem)), 1, theorem)
 
     # The checker compiles the proofs in the order of `theorems.json`, one after the other.
     def test_derived_every_rocq_proof_is_listed_after_those_that_it_imports(self):

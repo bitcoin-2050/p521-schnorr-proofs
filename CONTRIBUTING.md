@@ -27,7 +27,8 @@ A contribution that does not follow this can be closed without review. Your Engl
 
 - No `sorry`, no `Admitted`, no axiom that is not in `theorems.json`. The checker refuses them.
 - A statement is written in words of ordinary arithmetic, and says nothing of how the code works.
-- What a proof assumes is written in the README, in the same change.
+- A new theorem goes into `theorems.json` and into the page of its block, in [proved](proved), in the same change. What it assumes goes into `ASSUMPTIONS.md`.
+- `python3 tools/proved_pages.py --write` then puts the lines of the links and the counts of the README right.
 - Whole names, short lemmas, one step per lemma. Comments say why, not what.
 - No file of CompCert, and none that `clightgen` wrote: its license does not allow it here.
 - The files of `rust/P521SchnorrRust/Translation` are written by `tools/translate_rust.sh`, never by hand, except `FunsExternal.lean`.
