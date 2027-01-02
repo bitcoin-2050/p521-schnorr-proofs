@@ -4,6 +4,8 @@
 
 P-521 is an elliptic curve, like the one Bitcoin uses, with larger numbers. Two libraries verify its Schnorr signatures, one in [Rust](https://github.com/bitcoin-2050/p521-schnorr-rs) and one in [C](https://github.com/bitcoin-2050/p521-schnorr). The proofs cover the whole verification, from the bytes received to the answer: any bytes given as a key, a message and a signature.
 
+They read version 1.0.0 of each library. The C is now at version 1.1.1, and its code that verifies these signatures is the same. That version can also verify a second signature format, off by default, which these proofs do not cover.
+
 The proofs of SHRINCS are in [shrincs-proofs](https://github.com/bitcoin-2050/shrincs-proofs).
 
 - **288 theorems**: 119 in Lean, for the Rust and the mathematics, and 169 in Rocq, for the C. Lean and Rocq are programs that check proofs.
